@@ -281,6 +281,8 @@ gxy_io_rewrites:
     dest: https://forms.gle/YPpvTfUUdhdeqxh47
   - src: /GTA2026-info
     dest: https://training.galaxyproject.org/training-material/events/2026-05-18-galaxy-academy.html
+  - src: /GTA2027-trainer
+    dest: https://forms.gle/tvZmsZRbXBm1z6aY9
 
   # Other training events
   - src: /denbi-mg-2026
